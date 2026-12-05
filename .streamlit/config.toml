@@ -1,0 +1,9 @@
+[server]
+address = "localhost"
+port = 8501
+headless = true
+# 録画ファイル（数百MB）を動画プレイヤーで扱うため
+maxMessageSize = 1000
+
+[browser]
+gatherUsageStats = false
